@@ -7,7 +7,7 @@
 const { chromium } = require('/opt/node22/lib/node_modules/playwright');
 
 const PROXY = process.env.HTTPS_PROXY || process.env.https_proxy || 'http://127.0.0.1:38805';
-const CHROMIUM_PATH = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome';
+const CHROMIUM_PATH = '/opt/pw-browsers/chromium';
 
 async function fetchAgoda(url, checkIn, checkOut) {
   const browser = await chromium.launch({
